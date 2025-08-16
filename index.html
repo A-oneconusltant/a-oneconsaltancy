@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A-One Consultancy</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #004080;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #003366;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      display: block;
+    }
+    nav a:hover {
+      background: #002244;
+    }
+    section {
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .jobs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .job-card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .job-card h3 {
+      margin-top: 0;
+    }
+    .apply-btn {
+      display: inline-block;
+      margin-top: 10px;
+      background: #004080;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+    .apply-btn:hover {
+      background: #002244;
+    }
+    footer {
+      text-align: center;
+      background: #003366;
+      color: white;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      background: #004080;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #002244;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>A-One Consultancy</h1>
+  <p>Connecting Talent with Multinational Companies</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#jobs">Jobs</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+  <h2>Welcome to A-One Consultancy</h2>
+  <p>
+    At A-One Consultancy, we specialize in connecting skilled candidates with top multinational companies. 
+    Our mission is to help job seekers achieve their career goals while providing organizations with the best talent.
+  </p>
+</section>
+
+<section id="jobs">
+  <h2>Latest Job Openings</h2>
+  <div class="jobs">
+    <div class="job-card">
+      <h3>Software Engineer</h3>
+      <p>Location: Bangalore, India</p>
+      <p>Experience: 2+ Years</p>
+      <a class="apply-btn" href="https://forms.gle/your-google-form-link" target="_blank">Apply Now</a>
+    </div>
+    <div class="job-card">
+      <h3>Data Analyst</h3>
+      <p>Location: Hyderabad, India</p>
+      <p>Experience: 1-3 Years</p>
+      <a class="apply-btn" href="https://forms.gle/your-google-form-link" target="_blank">Apply Now</a>
+    </div>
+    <div class="job-card">
+      <h3>Customer Support Executive</h3>
+      <p>Location: Remote</p>
+      <p>Experience: Fresher / Experienced</p>
+      <a class="apply-btn" href="https://forms.gle/your-google-form-link" target="_blank">Apply Now</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 A-One Consultancy | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
